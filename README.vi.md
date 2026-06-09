@@ -37,19 +37,19 @@
 
 Operations & CRM là lớp quản trị và thực thi cho:
 
-- reservation calendar,
-- check-in và check-out,
-- reservation history,
-- guest folio,
-- guest communication,
-- housekeeping,
-- maintenance,
-- storage,
-- room management,
-- task assignment,
-- revenue management,
-- analytics và reporting,
-- employee management.
+- Reservation calendar,
+- Check-in và check-out,
+- Reservation history,
+- Guest folio,
+- Guest communication,
+- Housekeeping,
+- Maintenance,
+- Storage,
+- Room management,
+- Task assignment,
+- Revenue management,
+- Analytics và reporting,
+- Employee management.
 
 ## Xem Nhanh Giao Diện
 
@@ -66,11 +66,11 @@ Operations & CRM là lớp quản trị và thực thi cho:
 
 Nó cho đội vận hành một nơi tập trung để:
 
-- xem occupancy và hoạt động trong ngày,
-- điều phối reservations,
-- theo dõi guest history và folio,
-- quản lý housekeeping và maintenance,
-- nối công việc hằng ngày với bức tranh doanh thu.
+- Xem occupancy và hoạt động trong ngày,
+- Điều phối reservations,
+- Theo dõi guest history và folio,
+- Quản lý housekeeping và maintenance,
+- Nối công việc hằng ngày với bức tranh doanh thu.
 
 ## Tình Trạng Phát Hành
 

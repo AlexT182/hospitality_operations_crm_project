@@ -39,19 +39,19 @@
 
 Operations & CRM is the management and execution layer for:
 
-- reservation calendar,
-- check-in and check-out,
-- reservation history,
-- guest folio,
-- guest communication,
-- housekeeping,
-- maintenance,
-- storage,
-- room management,
-- task assignment,
-- revenue management,
-- analytics and reporting,
-- employee management.
+- Reservation calendar,
+- Check-in and check-out,
+- Reservation history,
+- Guest folio,
+- Guest communication,
+- Housekeeping,
+- Maintenance,
+- Storage,
+- Room management,
+- Task assignment,
+- Revenue management,
+- Analytics and reporting,
+- Employee management.
 
 ## Why It Feels Like A Real Operations Layer
 
@@ -75,11 +75,11 @@ This is the layer where hospitality execution becomes measurable.
 
 It gives operations teams one place to:
 
-- see occupancy and activity,
-- coordinate reservations,
-- track guest history and folios,
-- manage housekeeping and maintenance flows,
-- connect daily work with revenue visibility.
+- See occupancy and activity,
+- Coordinate reservations,
+- Track guest history and folios,
+- Manage housekeeping and maintenance flows,
+- Connect daily work with revenue visibility.
 
 ## Management Outcomes
 
