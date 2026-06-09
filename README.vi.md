@@ -10,7 +10,7 @@
 
 <p align="center">
   Sản phẩm này đóng vai trò lớp vận hành và CRM trong hệ sinh thái Hospitality Suite,
-  phụ trách reservation planning, guest folio, task coordination, room management và business reporting.
+  phụ trách kế hoạch đặt phòng, hồ sơ lưu trú của khách, điều phối tác vụ, quản lý phòng và báo cáo kinh doanh.
 </p>
 
 <p align="center">
@@ -37,19 +37,19 @@
 
 Operations & CRM là lớp quản trị và thực thi cho:
 
-- Reservation calendar,
+- Lịch đặt phòng,
 - Check-in và check-out,
-- Reservation history,
-- Guest folio,
-- Guest communication,
-- Housekeeping,
-- Maintenance,
-- Storage,
-- Room management,
-- Task assignment,
-- Revenue management,
-- Analytics và reporting,
-- Employee management.
+- Lịch sử đặt phòng,
+- Hồ sơ lưu trú của khách,
+- Giao tiếp với khách,
+- Buồng phòng,
+- Bảo trì,
+- Kho lưu trữ,
+- Quản lý phòng,
+- Phân công tác vụ,
+- Quản lý doanh thu,
+- Phân tích dữ liệu và báo cáo,
+- Quản lý nhân sự.
 
 ## Xem Nhanh Giao Diện
 
@@ -66,10 +66,10 @@ Operations & CRM là lớp quản trị và thực thi cho:
 
 Nó cho đội vận hành một nơi tập trung để:
 
-- Xem occupancy và hoạt động trong ngày,
-- Điều phối reservations,
-- Theo dõi guest history và folio,
-- Quản lý housekeeping và maintenance,
+- Xem công suất phòng và hoạt động trong ngày,
+- Điều phối đặt phòng,
+- Theo dõi lịch sử khách và hồ sơ lưu trú,
+- Quản lý buồng phòng và bảo trì,
 - Nối công việc hằng ngày với bức tranh doanh thu.
 
 ## Tình Trạng Phát Hành
@@ -83,4 +83,4 @@ Nó cho đội vận hành một nơi tập trung để:
 
 ## Lưu Ý Closed-Source
 
-Đây là sản phẩm closed-source và repo này chỉ tồn tại để chứa tài liệu public giới thiệu sản phẩm.
+Đây là sản phẩm closed-source và repo này chỉ tồn tại để chứa tài liệu công khai giới thiệu sản phẩm.
