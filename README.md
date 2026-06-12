@@ -1,6 +1,10 @@
 # Hospitality Operations & CRM
 
 <p align="center">
+  <a href="https://github.com/AlexT182"><img src="https://img.shields.io/badge/Back%20to-GitHub%20Hub-1b1713?style=for-the-badge&logo=github&logoColor=white" alt="Back to GitHub Hub"></a>
+</p>
+
+<p align="center">
   <a href="https://alphabotapphub.pages.dev/hospitalityreservation/"><img src="assets/screenshots/02-dashboard.png" alt="Hospitality Operations CRM" width="100%"></a>
 </p>
 
